@@ -1,0 +1,227 @@
+# ============================================================
+# Eco AI - Dự đoán Tiền điện Phòng trọ
+# .gitignore for Python + Streamlit projects
+# ============================================================
+
+# ============================================================
+# 🐍 PYTHON
+# ============================================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ============================================================
+# 🌐 VIRTUAL ENVIRONMENTS
+# ============================================================
+venv/
+env/
+ENV/
+.venv/
+.env/
+env.bak/
+venv.bak/
+
+# ============================================================
+# 🎨 STREAMLIT
+# ============================================================
+# Secrets file (CHỨA API KEYS - TUYỆT ĐỐI KHÔNG PUSH!)
+.streamlit/secrets.toml
+
+# Streamlit cache
+.streamlit/cache/
+
+# Local config (uncomment if you want to keep config private)
+# .streamlit/config.toml
+
+# ============================================================
+# 🔐 ENVIRONMENT VARIABLES
+# ============================================================
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+*.env
+
+# ============================================================
+# 💻 IDE / EDITORS
+# ============================================================
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm / IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*.swn
+*~
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ============================================================
+# 💾 OPERATING SYSTEMS
+# ============================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# ============================================================
+# 📓 JUPYTER NOTEBOOK
+# ============================================================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*-checkpoint.ipynb
+
+# IPython
+profile_default/
+ipython_config.py
+
+# ============================================================
+# 🧪 TESTING / COVERAGE
+# ============================================================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+nosetests.xml
+
+# ============================================================
+# 🔍 TYPE CHECKERS / LINTERS
+# ============================================================
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+
+# ============================================================
+# 🤖 MACHINE LEARNING ARTIFACTS
+# ============================================================
+# Model files (lớn, không nên push - nên dùng Git LFS hoặc cloud storage)
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.pb
+models/
+
+# MLflow / Weights & Biases
+mlruns/
+wandb/
+
+# ============================================================
+# 📝 LOGS
+# ============================================================
+*.log
+logs/
+log/
+
+# ============================================================
+# 🗃️ DATABASE / CACHE
+# ============================================================
+*.sqlite3
+*.db
+*.sqlite
+
+# ============================================================
+# 📦 PACKAGE MANAGERS
+# ============================================================
+# pip
+pip-wheel-metadata/
+share/python-wheels/
+
+# Poetry
+poetry.lock.bak
+
+# Pipenv
+Pipfile.lock
+
+# ============================================================
+# 📊 LARGE DATA FILES (tùy chọn)
+# ============================================================
+# Bỏ comment các dòng dưới nếu dữ liệu của bạn quá lớn (>50MB)
+# *.csv
+# *.xlsx
+# *.parquet
+# data/raw/
+# data/processed/
+
+# ============================================================
+# 🎨 ASSETS TẠM (tùy chọn)
+# ============================================================
+# Bỏ comment nếu bạn có nhiều ảnh/video tạm thời
+# *.tmp
+# *.temp
+# tmp/
+# temp/
